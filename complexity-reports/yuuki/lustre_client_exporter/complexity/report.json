@@ -1,9 +1,9 @@
 {
   "repository": "yuuki/lustre_client_exporter/complexity",
   "ref": "refs/heads/main",
-  "commit": "86c49bf1b1106bfae575f67d017053538f2d63c8",
+  "commit": "d4e06761866461a5863a7dad8b863f6708e12631",
   "base_ref": "refs/heads/main",
-  "timestamp": "2026-11-20T02:48:02.000991417Z",
+  "timestamp": "2026-12-28T12:00:52.166100765Z",
   "custom_metrics": [
     {
       "key": "code_complexity",
